@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BetAIBot и VillaScanBot — анализ ставок в Telegram</title>
-<meta name="description" content="Отправьте в BetAIBot скриншот матча и посмотрите, как ИИ объясняет коэффициент. Узнайте, как VillaScanBot сравнивает линии и находит вилки до начала игры.">
+<meta name="description" content="Посмотрите пример разбора матча по скриншоту в BetAIBot. Узнайте, что означают проценты в ответе ИИ и какие уведомления о вилках присылает VillaScanBot.">
 <link rel="canonical" href="https://betaibot.github.io/">
 
 
 <link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
-<meta property="og:title" content="BetAIBot и VillaScanBot — анализ ставок в Telegram"><meta property="og:description" content="Отправьте в BetAIBot скриншот матча и посмотрите, как ИИ объясняет коэффициент. Узнайте, как VillaScanBot сравнивает линии и находит вилки до начала игры."><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="BetAIBot"><meta property="og:url" content="https://betaibot.github.io/"><meta property="og:image" content="https://betaibot.github.io/hero-ru.webp">
+<meta property="og:title" content="BetAIBot и VillaScanBot — анализ ставок в Telegram"><meta property="og:description" content="Посмотрите пример разбора матча по скриншоту в BetAIBot. Узнайте, что означают проценты в ответе ИИ и какие уведомления о вилках присылает VillaScanBot."><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="BetAIBot"><meta property="og:url" content="https://betaibot.github.io/"><meta property="og:image" content="https://betaibot.github.io/hero-ru.webp">
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="logo" href="./" aria-label="BetAIBot, главная"><img src="icon.svg" width="32" height="32" alt="">Bet<span>AI</span>Bot</a>
-<nav><a href="#answer">Как работает</a><a href="#villa">VillaScanBot</a><a href="calculator/index.html">Калькулятор</a></nav>
+<nav><a href="#answer">Пример ответа</a><a href="#villa">VillaScanBot</a><a href="calculator/index.html">Калькулятор</a></nav>
 <a class="git" href="https://github.com/betaibot/betaibot.github.io" aria-label="Исходный код на GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.78.12 3.07a4.5 4.5 0 0 1 1.19 3.12c0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg><span>GitHub</span></a>
 </div></header>
 <main>
 <section class="hero"><div class="wrap split container">
 <div class="intro"><div class="label"><i></i> BetAIBot в Telegram</div>
 <h1>Разбор матча<br><em>по скриншоту</em></h1>
-<p>Отправьте в BetAIBot скриншот из приложения букмекера. Бот прочитает условие ставки, объяснит коэффициент и покажет, как ИИ оценивает шансы.</p>
+<p>Отправьте в BetAIBot скриншот из приложения букмекера. В ответ вы получите объяснение условия ставки, коэффициент и оценку шансов от ИИ.</p>
 <a class="action" href="https://t.me/KoefAIBot?start=ru"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.85 3.25C21 2.58 20 3 19.5 3.2L2 10.1c-1.4.56-1.3 1.47-.25 1.8l4.8 1.5L18 6.5c.54-.32.83-.04.41.34l-9.16 8.29-.35 5.13 2.97-2.93 5.02 3.67c1.14.66 1.89.33 2.17-.96l3.13-14.9c.17-.87.06-1.54-.34-1.89Z"/></svg> Открыть BetAIBot</a>
 <small>18+&nbsp;Прогноз может не сбыться.</small></div>
 <div class="scene">
@@ -47,7 +47,7 @@
 </div></div></div>
 </div></section>
 <section class="paper" id="answer"><div class="wrap">
-<div class="label"><i></i> Как работает BetAIBot</div>
+<div class="label"><i></i> Пример ответа BetAIBot</div>
 <h2>Что означают эти проценты?</h2>
 <div class="story"><div>
 <p>В примере «Брентфорд» играет с «Ньюкаслом». Для ставки на тотал важна сумма голов. Кто победит, значения не имеет.</p>
@@ -60,15 +60,15 @@
 </div></div>
 <div class="questions">
 <details><summary>Что должно быть видно на скриншоте?</summary><p>Оставьте в кадре обе команды, период игры, полное название исхода и коэффициент. Если обрезать слова «первый тайм», бот может принять ставку за тотал всего матча. Скройте баланс и личные данные.</p></details>
-<details><summary>Откуда берётся оценка ИИ?</summary><p>Бот сопоставляет линию с результатами последних игр и очных встреч. Для тотала важнее, сколько команды забивают и пропускают, чем число побед. У модели может не быть свежей информации о составе. Оценка 62% в примере может оказаться завышенной.</p></details>
+<details><summary>Что означают 62% в примере?</summary><p>Это оценка шанса, что команды забьют в сумме хотя бы три гола. Она ничего не говорит о победе конкретной команды. Даже при такой оценке матч может закончиться со счётом 0:0.</p></details>
 <details><summary>Какие виды спорта поддерживает BetAIBot?</summary><p>Футбол, баскетбол, теннис, хоккей, волейбол, ММА и киберспорт. Отправьте один скриншот и проверьте, правильно ли бот распознал событие и исход.</p></details>
 </div>
 </div></section>
 <section class="villa" id="villa"><div class="wrap split">
 <img width="900" height="600" src="vilki-phone-v1.webp" loading="lazy" alt="Две линии коэффициентов сходятся в одно уведомление Telegram">
 <div><div class="label"><i></i> VillaScanBot</div><h2>Один матч, разные коэффициенты</h2>
-<p>Чтобы сравнить линии до матча, откройте <a href="https://betaibot.online/vilki/">сканер вилок VillaScanBot</a>. Он ищет пары коэффициентов у разных букмекеров. В Telegram вы увидите матч, условия ставок и расчёт сумм для каждого исхода.</p>
-<p>Например, у одной конторы выше коэффициент на три гола и больше, у другой — на два и меньше. Сверьте <a href="https://betaibot.online/vilki/bukmekery/">список букмекеров и доступные рынки</a>. Если отличаются правила расчёта или меняется коэффициент, вилка может исчезнуть.</p>
+<p>Откройте <a href="https://betaibot.online/vilki/">сканер вилок VillaScanBot</a>, чтобы получать уведомления до начала игры. В сообщении вы увидите матч, букмекеров, коэффициенты и суммы для каждого исхода.</p>
+<p>Перед началом проверьте <a href="https://betaibot.online/vilki/bukmekery/">список букмекеров и доступные рынки</a>. Если отличаются правила расчёта или меняется коэффициент, вилка может исчезнуть.</p>
 <a class="action" href="https://t.me/VillaScanBot"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.85 3.25C21 2.58 20 3 19.5 3.2L2 10.1c-1.4.56-1.3 1.47-.25 1.8l4.8 1.5L18 6.5c.54-.32.83-.04.41.34l-9.16 8.29-.35 5.13 2.97-2.93 5.02 3.67c1.14.66 1.89.33 2.17-.96l3.13-14.9c.17-.87.06-1.54-.34-1.89Z"/></svg> Открыть VillaScanBot</a>
 <small>18+&nbsp;Выплата по расчёту не гарантирована.</small>
 </div></div></section>
