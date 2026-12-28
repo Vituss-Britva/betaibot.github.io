@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://betaibot.github.io/sitemap.xml

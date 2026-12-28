@@ -1,0 +1,35 @@
+nav [aria-current]{color:var(--aqua)}
+.calc{padding:70px 0}
+.calc h1{font-size:clamp(39px,5vw,68px)}
+.calc p{max-width:76ch;font-size:17px}
+.tool{margin:44px 0;display:grid;grid-template-columns:34% 1fr;border:1px solid #31445b;border-radius:20px;overflow:hidden}
+form,.result{padding:clamp(26px,3vw,48px)}
+form{background:#0b1c31}
+fieldset{border:none;margin:0;padding:0;min-width:0}
+form label,legend{font-size:15px;color:#cfdded}
+form>label:not([hidden]){display:block;margin:18px 0}
+button,input{font:inherit;color:inherit}
+input[inputmode],.switch{padding:12px 15px;display:block;margin-top:8px;width:100%;border-radius:8px;background:#051121;color:white;border:1px solid #3a526e;font-size:18px}
+.switch{display:flex;padding:4px}
+.switch label{width:50%;position:relative;cursor:pointer}
+.switch input{position:absolute;opacity:0}
+.switch span{display:block;padding:9px;text-align:center;border-radius:6px}
+.switch input:checked+span{background:var(--aqua);color:#001920;font-weight:650}
+.switch input:focus-visible+span{outline:2px solid #fc9d3e}
+button{background:none;border:none;padding:6px 0;color:var(--aqua);cursor:pointer}
+button:hover{text-decoration:underline}
+.result{background:#f0f5fa;color:#061a31;font-variant-numeric:tabular-nums;min-width:0}
+.calc h2{font-size:clamp(30px,3vw,42px);margin-top:0}
+.stat,.diff{display:flex;gap:15px;justify-content:space-between}
+.stat{justify-content:start;gap:8%;color:#385267;font-size:15px}
+.stat b{display:block;color:#044f9c;font-size:clamp(26px,3vw,40px);letter-spacing:-.04em}
+table{width:100%;border-collapse:collapse;text-align:right;margin:24px 0;font-size:clamp(14px,1.35vw,18px)}
+td,th{border-bottom:1px solid #c1d0df;padding:14px 0;overflow-wrap:anywhere;max-width:24vw}
+th{font-size:14px;font-weight:500;color:#385267}
+th:first-child,td:first-child{text-align:left}
+.diff{margin-top:8px}.diff b{text-align:right}
+.result p{color:#415567;margin-top:26px;font-size:14px}
+#error{color:#a12718}
+.method{padding:30px 0}.method a{display:inline-block;margin-top:26px;color:var(--aqua)}
+@media(max-width:850px){.tool{grid-template-columns:100%}.calc{padding:45px 0}}
+@media(max-width:545px){.result,form{padding:22px 14px}.stat,.diff{font-size:14px}table,th{font-size:clamp(11px,3.2vw,14px)}.calc>p{font-size:16px}}
