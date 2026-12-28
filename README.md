@@ -1,6 +1,6 @@
 # BetAIBot и VillaScanBot
 
-**[BetAIBot](https://betaibot.online/)** объясняет ставку по скриншоту. **[VillaScanBot](https://betaibot.online/vilki/)** присылает уведомления о букмекерских вилках. Оба сервиса доступны в Telegram.
+**BetAIBot** предлагает [анализ ставок по скриншоту](https://betaibot.online/). **VillaScanBot** помогает с [поиском букмекерских вилок](https://betaibot.online/vilki/). Оба сервиса доступны в Telegram.
 
 [Посмотреть пример ответа на сайте](https://betaibot.github.io/)
 
@@ -24,7 +24,7 @@
 
 Откройте [@VillaScanBot](https://t.me/VillaScanBot), чтобы получать уведомления о вилках до начала матча. В сообщении вы увидите событие, рынок, коэффициенты и суммы для каждого исхода. Перед использованием проверьте, актуальны ли условия у обоих букмекеров.
 
-[Доступные букмекеры и виды спорта](https://betaibot.online/vilki/bukmekery/)
+[Список букмекеров для вилок](https://betaibot.online/vilki/bukmekery/) поможет проверить, какие виды спорта доступны в каждой конторе.
 
 ## Сайт и калькулятор
 
